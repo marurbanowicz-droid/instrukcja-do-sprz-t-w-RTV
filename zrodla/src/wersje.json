@@ -1,0 +1,5 @@
+[
+ {"wersja":"1.4","data":"2026-12-31","zmiany":["Aplikacja sama informuje o nowej wersji, pokazuje listę zmian i aktualizuje się po Twojej zgodzie."]},
+ {"wersja":"1.3","data":"2026-12-31","zmiany":["Przycisk „Wyłącz rzutnik” uruchamia scenę „wyłącz rzutnik”.","Pytanie po wyłączeniu rzutnika obejmuje wzmacniacz i światło."]},
+ {"wersja":"1.2","data":"2026-12-30","zmiany":["Prawdziwe zdjęcia Marantza i odtwarzacza CD z zaznaczonymi złączami.","Nowe ścieżki: „Skończyłem, wyłącz sprzęt” i „Coś nie działa”.","Kablówka jednym pilotem."]}
+]
